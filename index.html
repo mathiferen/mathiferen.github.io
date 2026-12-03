@@ -1,0 +1,1123 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>男模世界_男模赛事与模特档案_男装秀场与型录</title>
+<meta name="description" content="男模世界是聚焦男模行业的内容站，收录男模赛事赛程、模特档案、男装秀场型录、经纪机构签约与新人选拔解读，适合关注男模行业与男装时尚的读者查阅。">
+<meta name="keywords" content="男模赛事,男装秀场,模特经纪,型录大片,新人选拔">
+<style>
+:root{
+  --ink:#14151a;
+  --ink-2:#3a3d47;
+  --ink-3:#6b6f7d;
+  --line:#e3e2e0;
+  --line-2:#efeeec;
+  --bg:#f7f6f3;
+  --panel:#ffffff;
+  --brand:#1b1f2a;
+  --accent:#b8894a;
+  --accent-2:#8c6234;
+  --accent-soft:#f3ece1;
+  --radius:12px;
+  --radius-s:8px;
+  --shadow:0 1px 2px rgba(20,21,26,.05),0 8px 24px rgba(20,21,26,.06);
+  --shadow-s:0 1px 2px rgba(20,21,26,.05);
+  --head-h:60px;
+  --notice-h:36px;
+  --max:1320px;
+  --font:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0;font-family:var(--font);background:var(--bg);color:var(--ink);
+  font-size:15px;line-height:1.7;
+}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+h1,h2,h3,h4{margin:0;line-height:1.35;font-weight:700;letter-spacing:.01em}
+p{margin:0}
+ul,ol{margin:0;padding:0;list-style:none}
+button{font-family:inherit}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:4px}
+
+/* ===== 吸顶公告条 + 页头 ===== */
+.sticky-top{position:sticky;top:0;z-index:60}
+.notice-bar{
+  height:var(--notice-h);background:var(--brand);color:#e8e4dc;
+  display:flex;align-items:center;font-size:12.5px;letter-spacing:.02em;
+}
+.notice-inner{
+  max-width:var(--max);margin:0 auto;padding:0 20px;width:100%;
+  display:flex;align-items:center;gap:10px;overflow:hidden;white-space:nowrap;
+}
+.notice-dot{width:6px;height:6px;border-radius:50%;background:var(--accent);flex:0 0 auto}
+.notice-text{overflow:hidden;text-overflow:ellipsis}
+.notice-text b{color:#fff;font-weight:600}
+.notice-more{margin-left:auto;color:#c9bda9;flex:0 0 auto;font-size:12px;border-bottom:1px solid rgba(201,189,169,.4)}
+.notice-more:hover{color:#fff}
+
+.site-header{
+  height:var(--head-h);background:rgba(255,255,255,.94);backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  max-width:var(--max);margin:0 auto;padding:0 20px;height:100%;
+  display:flex;align-items:center;gap:26px;
+}
+.brand{display:flex;align-items:center;gap:9px;flex:0 0 auto}
+.brand-mark{width:30px;height:30px;flex:0 0 auto}
+.brand-text{font-size:18px;font-weight:800;letter-spacing:.06em;color:var(--brand)}
+.brand-sub{font-size:10px;color:var(--ink-3);letter-spacing:.16em;display:block;font-weight:500;margin-top:-2px}
+.nav-main{display:flex;align-items:center;gap:2px;flex:1 1 auto;overflow:hidden}
+.nav-main a{
+  font-size:13.5px;color:var(--ink-2);padding:6px 11px;border-radius:6px;white-space:nowrap;
+  transition:background .15s,color .15s;
+}
+.nav-main a:hover{background:var(--accent-soft);color:var(--accent-2)}
+.header-tools{display:flex;align-items:center;gap:10px;flex:0 0 auto}
+.search-wrap{position:relative;display:flex;align-items:center}
+.search-input{
+  width:150px;height:32px;border:1px solid var(--line);border-radius:16px;background:#faf9f7;
+  padding:0 32px 0 12px;font-size:13px;color:var(--ink);transition:border .15s,width .2s;
+}
+.search-input:focus{border-color:var(--accent);width:200px;outline:none}
+.search-btn{
+  position:absolute;right:4px;width:26px;height:26px;border:0;background:transparent;cursor:pointer;
+  display:flex;align-items:center;justify-content:center;border-radius:50%;color:var(--ink-3);
+}
+.search-btn:hover{background:var(--accent-soft);color:var(--accent-2)}
+.btn-join{
+  height:32px;padding:0 15px;border-radius:16px;background:var(--brand);color:#fff;font-size:13px;
+  display:inline-flex;align-items:center;border:0;cursor:pointer;letter-spacing:.03em;
+}
+.btn-join:hover{background:#000}
+.menu-toggle{display:none;width:34px;height:34px;border:1px solid var(--line);background:#fff;border-radius:8px;cursor:pointer;align-items:center;justify-content:center}
+.menu-toggle span{display:block;width:15px;height:1.5px;background:var(--ink-2);position:relative}
+.menu-toggle span::before,.menu-toggle span::after{content:"";position:absolute;left:0;width:15px;height:1.5px;background:var(--ink-2)}
+.menu-toggle span::before{top:-5px}.menu-toggle span::after{top:5px}
+
+/* ===== 锚点偏移 ===== */
+section[id],div[id].anchor{scroll-margin-top:calc(var(--notice-h) + var(--head-h) + 14px)}
+
+/* ===== 布局 ===== */
+.wrap{max-width:var(--max);margin:0 auto;padding:0 20px}
+.layout{display:grid;grid-template-columns:180px minmax(0,1fr) 250px;gap:26px;align-items:start;padding:26px 0 10px}
+.channel-col,.aside-col{position:sticky;top:calc(var(--notice-h) + var(--head-h) + 16px);align-self:start}
+@media(max-width:1180px){.layout{grid-template-columns:170px minmax(0,1fr) 220px;gap:20px}}
+@media(max-width:1024px){
+  .layout{grid-template-columns:minmax(0,1fr) 240px;gap:22px}
+  .channel-col{position:static;grid-column:1/-1;order:-1}
+  .channel-list{display:flex;flex-wrap:wrap;gap:8px}
+  .channel-list li{flex:0 0 auto}
+  .channel-list a{padding:7px 13px;border-radius:16px;background:#fff;border:1px solid var(--line)}
+}
+@media(max-width:740px){
+  .layout{grid-template-columns:minmax(0,1fr);gap:20px;padding-top:18px}
+  .aside-col{position:static;grid-column:1/-1}
+  .nav-main{display:none}
+  .nav-main.open{display:flex;position:absolute;top:calc(var(--notice-h) + var(--head-h));left:0;right:0;background:#fff;flex-direction:column;align-items:stretch;padding:10px 16px 16px;border-bottom:1px solid var(--line);gap:2px;box-shadow:var(--shadow);max-height:70vh;overflow:auto}
+  .nav-main.open a{padding:10px 8px}
+  .menu-toggle{display:flex}
+  .search-input{width:120px}
+  .search-input:focus{width:140px}
+  .btn-join{display:none}
+}
+
+/* ===== 首屏 ===== */
+.hero{
+  background:linear-gradient(160deg,#1b1f2a 0%,#232838 52%,#2b3145 100%);
+  color:#f2efe9;position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background:radial-gradient(720px 340px at 82% -10%,rgba(184,137,74,.30),transparent 62%);
+}
+.hero-inner{
+  max-width:var(--max);margin:0 auto;padding:44px 20px 48px;position:relative;z-index:1;
+  display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:36px;align-items:center;
+}
+.hero-eyebrow{
+  display:inline-flex;align-items:center;gap:8px;font-size:12px;letter-spacing:.16em;
+  color:#c9bda9;border:1px solid rgba(201,189,169,.35);border-radius:14px;padding:4px 12px;margin-bottom:16px;
+}
+.hero h1{font-size:clamp(30px,4.4vw,50px);letter-spacing:.06em;color:#fff;font-weight:800}
+.hero-lead{margin-top:14px;font-size:15px;line-height:1.85;color:#c9c6be;max-width:560px}
+.hero-lead b{color:#f2efe9;font-weight:600}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+.btn-primary{
+  height:42px;padding:0 22px;border-radius:21px;background:var(--accent);color:#1b1f2a;
+  font-weight:700;font-size:14px;display:inline-flex;align-items:center;gap:8px;border:0;cursor:pointer;
+}
+.btn-primary:hover{background:#c99a5c}
+.btn-ghost{
+  height:42px;padding:0 20px;border-radius:21px;border:1px solid rgba(242,239,233,.35);color:#f2efe9;
+  font-size:14px;display:inline-flex;align-items:center;gap:8px;
+}
+.btn-ghost:hover{background:rgba(242,239,233,.1)}
+.hero-stats{display:flex;gap:28px;margin-top:30px;flex-wrap:wrap}
+.hero-stats div strong{display:block;font-size:22px;color:#fff;font-weight:800;letter-spacing:.02em}
+.hero-stats div span{font-size:12px;color:#a9a49b;letter-spacing:.06em}
+.hero-visual{position:relative}
+.hero-visual svg{width:100%;height:auto;display:block;filter:drop-shadow(0 18px 40px rgba(0,0,0,.35))}
+@media(max-width:900px){
+  .hero-inner{grid-template-columns:minmax(0,1fr);padding:34px 20px 38px}
+  .hero-visual{order:-1;max-width:420px}
+}
+
+/* ===== 通用板块 ===== */
+.section{margin-bottom:34px}
+.section-head{display:flex;align-items:flex-end;gap:12px;margin-bottom:16px;flex-wrap:wrap}
+.section-head h2{font-size:20px;letter-spacing:.02em}
+.section-head h2::before{
+  content:"";display:inline-block;width:4px;height:16px;background:var(--accent);
+  border-radius:2px;margin-right:9px;vertical-align:-2px;
+}
+.section-sub{font-size:12.5px;color:var(--ink-3);margin-left:auto;letter-spacing:.02em}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow-s)}
+.pad{padding:20px}
+.prose p{color:var(--ink-2);font-size:14.5px;line-height:1.9;margin-bottom:12px}
+.prose p:last-child{margin-bottom:0}
+
+/* 频道索引（左栏） */
+.channel-title{font-size:12px;letter-spacing:.16em;color:var(--ink-3);margin-bottom:10px;text-transform:uppercase}
+.channel-list li{margin-bottom:2px}
+.channel-list a{
+  display:flex;align-items:center;gap:8px;padding:8px 10px;border-radius:var(--radius-s);
+  font-size:13.5px;color:var(--ink-2);transition:background .15s,color .15s;
+}
+.channel-list a:hover{background:var(--accent-soft);color:var(--accent-2)}
+.channel-list a .ct{font-size:11px;color:var(--ink-3);margin-left:auto;font-variant-numeric:tabular-nums}
+.channel-note{margin-top:16px;padding:12px;background:#fbfaf7;border:1px dashed var(--line);border-radius:var(--radius-s);font-size:12px;color:var(--ink-3);line-height:1.7}
+
+/* 精选卡片 */
+.card-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+@media(max-width:900px){.card-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.card-grid{grid-template-columns:minmax(0,1fr)}}
+.card{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .18s,box-shadow .18s;
+}
+.card:hover{transform:translateY(-2px);box-shadow:var(--shadow)}
+.card-media{position:relative;aspect-ratio:4/3;background:#eee;overflow:hidden}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform .35s}
+.card:hover .card-media img{transform:scale(1.04)}
+.card-tag{
+  position:absolute;top:10px;left:10px;background:rgba(27,31,42,.86);color:#f2efe9;
+  font-size:11px;padding:3px 9px;border-radius:11px;letter-spacing:.04em;backdrop-filter:blur(4px);
+}
+.card-body{padding:13px 14px 15px;display:flex;flex-direction:column;gap:8px;flex:1}
+.card-body h3{font-size:15px;line-height:1.45}
+.card-body h3 a:hover{color:var(--accent-2)}
+.card-desc{font-size:13px;color:var(--ink-3);line-height:1.72;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.card-tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:4px}
+.tag{
+  font-size:11.5px;color:var(--ink-2);background:#f4f2ee;border:1px solid var(--line-2);
+  padding:2px 8px;border-radius:10px;white-space:nowrap;
+}
+.card-meta{display:flex;align-items:center;gap:12px;font-size:11.5px;color:var(--ink-3);border-top:1px solid var(--line-2);padding-top:9px}
+.card-meta .hot{color:var(--accent-2);font-weight:600;font-variant-numeric:tabular-nums}
+
+/* 动态列表 */
+.updates{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 24px}
+@media(max-width:740px){.updates{grid-template-columns:minmax(0,1fr)}}
+.update-item{display:flex;gap:12px;padding:12px 0;border-bottom:1px dashed var(--line-2);align-items:flex-start}
+.update-item:last-child{border-bottom:0}
+.update-time{
+  flex:0 0 auto;font-size:11.5px;color:var(--accent-2);background:var(--accent-soft);
+  border-radius:6px;padding:2px 7px;margin-top:2px;font-variant-numeric:tabular-nums;letter-spacing:.03em;
+}
+.update-item h4{font-size:14px;margin-bottom:2px}
+.update-item p{font-size:12.5px;color:var(--ink-3);line-height:1.6}
+
+/* 分类入口 */
+.cat-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+@media(max-width:900px){.cat-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.cat-item{
+  display:block;background:var(--panel);border:1px solid var(--line);border-radius:var(--radius-s);
+  padding:14px 15px;transition:border-color .15s,background .15s;
+}
+.cat-item:hover{border-color:var(--accent);background:#fffdf9}
+.cat-item strong{display:block;font-size:14px;margin-bottom:3px}
+.cat-item span{font-size:11.5px;color:var(--ink-3);line-height:1.55;display:block}
+.cat-item em{font-style:normal;font-size:11px;color:var(--accent-2);display:inline-block;margin-top:7px;letter-spacing:.04em}
+
+/* 深度解析 */
+.deep h3{font-size:16px;margin:20px 0 8px;color:var(--brand)}
+.deep h3:first-child{margin-top:0}
+.deep p{color:var(--ink-2);font-size:14.5px;line-height:1.9;margin-bottom:11px}
+.deep ul{margin:0 0 12px;padding-left:2px}
+.deep li{
+  position:relative;padding-left:16px;font-size:14px;color:var(--ink-2);line-height:1.85;margin-bottom:6px;
+}
+.deep li::before{content:"";position:absolute;left:2px;top:.72em;width:5px;height:5px;border-radius:50%;background:var(--accent)}
+.deep-split{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,.65fr);gap:22px}
+@media(max-width:820px){.deep-split{grid-template-columns:minmax(0,1fr)}}
+.quote-card{
+  background:linear-gradient(170deg,#1b1f2a,#2a3042);color:#e9e5dc;border-radius:var(--radius);
+  padding:20px;display:flex;flex-direction:column;gap:12px;
+}
+.quote-card p{font-size:13.5px;line-height:1.85;color:#d6d2c9}
+.quote-card .who{font-size:12px;color:var(--accent);letter-spacing:.06em;margin-top:auto}
+.quote-card .who b{display:block;color:#fff;font-size:13px;letter-spacing:.02em}
+
+/* 体验指南步骤 */
+.steps{counter-reset:s;display:grid;gap:12px}
+.step{
+  counter-increment:s;position:relative;background:var(--panel);border:1px solid var(--line);
+  border-radius:var(--radius-s);padding:14px 16px 14px 54px;
+}
+.step::before{
+  content:counter(s,decimal-leading-zero);position:absolute;left:14px;top:13px;
+  font-size:15px;font-weight:800;color:var(--accent);letter-spacing:.02em;font-variant-numeric:tabular-nums;
+}
+.step h4{font-size:14.5px;margin-bottom:4px}
+.step p{font-size:13px;color:var(--ink-3);line-height:1.72}
+
+/* FAQ */
+.faq{display:grid;gap:8px}
+.faq details{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius-s);overflow:hidden;
+}
+.faq summary{
+  cursor:pointer;list-style:none;padding:13px 16px;font-size:14px;font-weight:600;color:var(--ink);
+  display:flex;align-items:center;gap:10px;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::before{
+  content:"+";flex:0 0 auto;width:18px;height:18px;border-radius:50%;background:var(--accent-soft);
+  color:var(--accent-2);font-size:13px;display:flex;align-items:center;justify-content:center;font-weight:700;
+}
+.faq details[open] summary::before{content:"−"}
+.faq details[open] summary{border-bottom:1px solid var(--line-2)}
+.faq .ans{padding:12px 16px 15px 44px;font-size:13.5px;color:var(--ink-2);line-height:1.85}
+
+/* 评论 */
+.comments{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+@media(max-width:740px){.comments{grid-template-columns:minmax(0,1fr)}}
+.comment{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius-s);padding:12px 14px}
+.comment-top{display:flex;align-items:center;gap:8px;margin-bottom:6px}
+.avatar{
+  width:24px;height:24px;border-radius:50%;background:var(--accent-soft);color:var(--accent-2);
+  font-size:11px;font-weight:700;display:flex;align-items:center;justify-content:center;flex:0 0 auto;
+}
+.comment-top b{font-size:12.5px;font-weight:600;color:var(--ink)}
+.comment-top span{font-size:11px;color:var(--ink-3);margin-left:auto}
+.comment p{font-size:13px;color:var(--ink-2);line-height:1.75}
+.comment p em{font-style:normal;color:var(--accent-2);font-weight:600}
+
+/* 资讯 */
+.news-list{display:grid;gap:0}
+.news-item{display:grid;grid-template-columns:96px minmax(0,1fr);gap:14px;padding:14px 0;border-bottom:1px solid var(--line-2)}
+.news-item:last-child{border-bottom:0}
+.news-thumb{aspect-ratio:3/2;border-radius:var(--radius-s);overflow:hidden;background:#eee}
+.news-thumb img{width:100%;height:100%;object-fit:cover}
+.news-item h4{font-size:14.5px;margin-bottom:3px}
+.news-item h4 a:hover{color:var(--accent-2)}
+.news-meta{font-size:11.5px;color:var(--ink-3);margin-bottom:4px;letter-spacing:.02em}
+.news-meta time{font-variant-numeric:tabular-nums}
+.news-item p{font-size:13px;color:var(--ink-3);line-height:1.7}
+
+/* 相关推荐标签索引 */
+.reco{display:flex;flex-wrap:wrap;gap:8px}
+.reco a{
+  font-size:13px;padding:6px 13px;border-radius:16px;background:#fff;border:1px solid var(--line);
+  color:var(--ink-2);transition:all .15s;
+}
+.reco a:hover{border-color:var(--accent);color:var(--accent-2);background:#fffdf9}
+.reco a small{color:var(--ink-3);margin-left:5px;font-size:11px}
+
+/* 榜单 */
+.rank-list{display:grid;gap:0}
+.rank-item{display:flex;gap:12px;align-items:center;padding:10px 0;border-bottom:1px dashed var(--line-2)}
+.rank-item:last-child{border-bottom:0}
+.rank-no{
+  flex:0 0 auto;width:22px;height:22px;border-radius:6px;background:#f2f0ec;color:var(--ink-3);
+  font-size:12px;font-weight:700;display:flex;align-items:center;justify-content:center;font-variant-numeric:tabular-nums;
+}
+.rank-item:nth-child(1) .rank-no{background:var(--brand);color:#fff}
+.rank-item:nth-child(2) .rank-no{background:#5a5f6e;color:#fff}
+.rank-item:nth-child(3) .rank-no{background:var(--accent);color:#fff}
+.rank-item b{font-size:13.5px;font-weight:600;flex:1 1 auto;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.rank-item span{font-size:11.5px;color:var(--ink-3);flex:0 0 auto;font-variant-numeric:tabular-nums}
+
+/* 侧栏 */
+.aside-block{margin-bottom:20px}
+.aside-block:last-child{margin-bottom:0}
+.aside-title{font-size:13px;font-weight:700;letter-spacing:.06em;margin-bottom:10px;color:var(--brand);display:flex;align-items:center;gap:7px}
+.aside-title::before{content:"";width:3px;height:12px;background:var(--accent);border-radius:2px}
+.aside-list li{padding:8px 0;border-bottom:1px dashed var(--line-2);font-size:13px;line-height:1.6;color:var(--ink-2)}
+.aside-list li:last-child{border-bottom:0}
+.aside-list li b{display:block;font-size:13px;color:var(--ink);font-weight:600;margin-bottom:1px}
+.aside-list li small{color:var(--ink-3);font-size:11.5px}
+.aside-link{display:block;font-size:13px;color:var(--ink-2);padding:6px 0}
+.aside-link:hover{color:var(--accent-2)}
+.aside-cta{background:linear-gradient(165deg,#1b1f2a,#2b3145);color:#e9e5dc;border-radius:var(--radius);padding:16px}
+.aside-cta h4{font-size:14px;color:#fff;margin-bottom:6px}
+.aside-cta p{font-size:12px;color:#b9b4ab;line-height:1.7;margin-bottom:12px}
+.aside-cta a{
+  display:inline-flex;align-items:center;gap:6px;font-size:12.5px;color:#1b1f2a;background:var(--accent);
+  padding:6px 14px;border-radius:14px;font-weight:600;
+}
+.aside-cta a:hover{background:#c99a5c}
+.aside-search{position:relative}
+.aside-search input{
+  width:100%;height:34px;border:1px solid var(--line);border-radius:8px;padding:0 12px;font-size:13px;background:#fff;
+}
+.aside-search input:focus{outline:none;border-color:var(--accent)}
+.aside-search-result{font-size:12px;color:var(--ink-3);margin-top:8px;line-height:1.7}
+
+/* 搜索无结果 */
+.no-result{padding:14px;background:#fbfaf7;border:1px dashed var(--line);border-radius:var(--radius-s);font-size:13px;color:var(--ink-3);text-align:center}
+
+/* 页脚 */
+.site-footer{background:var(--brand);color:#b9b4ab;margin-top:38px}
+.footer-inner{max-width:var(--max);margin:0 auto;padding:40px 20px 26px}
+.footer-top{display:grid;grid-template-columns:minmax(0,1.3fr) repeat(3,minmax(0,.75fr));gap:28px}
+@media(max-width:860px){.footer-top{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.footer-top{grid-template-columns:minmax(0,1fr)}}
+.footer-brand{display:flex;align-items:center;gap:9px;margin-bottom:12px}
+.footer-brand .brand-text{color:#fff}
+.footer-brand .brand-sub{color:#8e8a82}
+.footer-about{font-size:13px;line-height:1.85;color:#9d988f;max-width:340px}
+.footer-col h5{font-size:12.5px;color:#fff;letter-spacing:.08em;margin:0 0 10px;font-weight:600}
+.footer-col a{display:block;font-size:13px;color:#9d988f;padding:3px 0}
+.footer-col a:hover{color:var(--accent)}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.1);margin-top:28px;padding-top:16px;
+  display:flex;flex-wrap:wrap;gap:8px 18px;font-size:11.5px;color:#7c786f;line-height:1.8;
+}
+.footer-bottom span{color:#8e8a82}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="sticky-top">
+  <div class="notice-bar" role="status" aria-label="站内公告">
+    <div class="notice-inner">
+      <span class="notice-dot" aria-hidden="true"></span>
+      <span class="notice-text"><b>本周新增 14 份男模档案</b>：米兰秋冬男装周 12 场型录已归档，新人选拔 3 场开放报名</span>
+      <a class="notice-more" href="#updates">查看更新</a>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#top" aria-label="男模世界 首页">
+        <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true">
+          <rect x="1" y="1" width="30" height="30" rx="8" fill="#1b1f2a"/>
+          <path d="M9 23V11.6l7 6.2 7-6.2V23" fill="none" stroke="#b8894a" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="16" cy="8.4" r="1.7" fill="#f2efe9"/>
+        </svg>
+        <span>
+          <span class="brand-text">男模世界</span>
+          <span class="brand-sub">MALE MODEL WORLD</span>
+        </span>
+      </a>
+
+      <nav class="nav-main" id="navMain" aria-label="主导航">
+        <a href="#overview">行业概览</a>
+        <a href="#featured">精选档案</a>
+        <a href="#updates">最新动态</a>
+        <a href="#categories">分类入口</a>
+        <a href="#deep">深度解析</a>
+        <a href="#guide">体验指南</a>
+        <a href="#faq">常见问答</a>
+        <a href="#comments">社区评论</a>
+        <a href="#news">相关资讯</a>
+      </nav>
+
+      <div class="header-tools">
+        <div class="search-wrap">
+          <label for="siteSearch" class="visually-hidden" style="position:absolute;left:-9999px">搜索男模档案与赛事</label>
+          <input id="siteSearch" class="search-input" type="search" placeholder="搜档案 / 赛事" autocomplete="off">
+          <button class="search-btn" type="button" id="searchBtn" aria-label="搜索">
+            <svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="5" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M11 11l3.4 3.4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+          </button>
+        </div>
+        <button class="btn-join" type="button" id="joinBtn">投稿档案</button>
+        <button class="menu-toggle" type="button" id="menuToggle" aria-label="展开导航" aria-expanded="false" aria-controls="navMain"><span></span></button>
+      </div>
+    </div>
+  </header>
+</div>
+
+<main id="top">
+
+  <!-- 首屏 -->
+  <section class="hero" aria-label="男模世界 首屏">
+    <div class="hero-inner">
+      <div>
+        <span class="hero-eyebrow">MALE MODEL WORLD · 行业内容站</span>
+        <h1>男模世界</h1>
+        <p class="hero-lead">
+          这里收录男模行业的<b>赛事赛程、模特档案、秀场型录与经纪签约</b>信息。从国际男装周的走秀名单，到新人选拔的报名节点，再到杂志型录的拍摄团队构成，按可检索的具体条目组织，方便你快速定位一位模特、一场赛事或一组型录。
+        </p>
+        <div class="hero-actions">
+          <a class="btn-primary" href="#featured">
+            浏览精选档案
+            <svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+          <a class="btn-ghost" href="#updates">本周更新 14 条</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>1,286</strong><span>在册男模档案</span></div>
+          <div><strong>96</strong><span>赛事与选拔记录</span></div>
+          <div><strong>418</strong><span>秀场型录归档</span></div>
+        </div>
+      </div>
+
+      <div class="hero-visual" aria-hidden="true">
+        <svg viewBox="0 0 420 340" role="presentation">
+          <defs>
+            <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#b8894a" stop-opacity=".95"/>
+              <stop offset="1" stop-color="#8c6234" stop-opacity=".75"/>
+            </linearGradient>
+            <linearGradient id="g2" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#f2efe9" stop-opacity=".18"/>
+              <stop offset="1" stop-color="#f2efe9" stop-opacity="0"/>
+            </linearGradient>
+          </defs>
+          <rect x="0" y="0" width="420" height="340" rx="18" fill="url(#g2)"/>
+          <!-- 舞台光 -->
+          <path d="M210 26 L96 320 L324 320 Z" fill="#f2efe9" opacity=".06"/>
+          <!-- 三个剪影身形 -->
+          <g opacity=".92">
+            <g fill="url(#g1)">
+              <circle cx="128" cy="112" r="15"/>
+              <path d="M128 130c-17 0-27 12-27 30v58h13v-40l4 96h20l4-96v40h13v-58c0-18-10-30-27-30z"/>
+            </g>
+            <g fill="#f2efe9" opacity=".9">
+              <circle cx="210" cy="88" r="18"/>
+              <path d="M210 110c-21 0-33 14-33 36v62h15v-42l5 106h26l5-106v42h15v-62c0-22-12-36-33-36z"/>
+            </g>
+            <g fill="url(#g1)" opacity=".78">
+              <circle cx="292" cy="116" r="14"/>
+              <path d="M292 133c-16 0-26 11-26 28v56h12v-38l4 92h20l4-92v38h12v-56c0-17-10-28-26-28z"/>
+            </g>
+          </g>
+          <!-- 地面椭圆 -->
+          <ellipse cx="210" cy="322" rx="150" ry="10" fill="#b8894a" opacity=".22"/>
+          <!-- 装饰线 -->
+          <g stroke="#f2efe9" stroke-opacity=".22" stroke-width="1">
+            <line x1="40" y1="286" x2="380" y2="286"/>
+            <line x1="40" y1="60" x2="380" y2="60"/>
+          </g>
+          <g fill="#b8894a" opacity=".85">
+            <circle cx="40" cy="60" r="3"/><circle cx="380" cy="60" r="3"/>
+            <circle cx="40" cy="286" r="3"/><circle cx="380" cy="286" r="3"/>
+          </g>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <div class="layout">
+
+      <!-- 左：频道索引 -->
+      <aside class="channel-col" aria-label="频道索引">
+        <p class="channel-title">频道索引</p>
+        <ul class="channel-list">
+          <li><a href="#categories">赛事选拔<span class="ct">24</span></a></li>
+          <li><a href="#featured">模特档案<span class="ct">1286</span></a></li>
+          <li><a href="#featured">男装秀场<span class="ct">312</span></a></li>
+          <li><a href="#featured">杂志型录<span class="ct">106</span></a></li>
+          <li><a href="#categories">经纪机构<span class="ct">58</span></a></li>
+          <li><a href="#guide">新人入门<span class="ct">19</span></a></li>
+          <li><a href="#deep">行业规则<span class="ct">31</span></a></li>
+          <li><a href="#updates">探班现场<span class="ct">47</span></a></li>
+          <li><a href="#news">造型与形体<span class="ct">22</span></a></li>
+          <li><a href="#rank">榜单排行<span class="ct">9</span></a></li>
+        </ul>
+        <div class="channel-note">
+          每周三更新走秀名单与签约动态；赛事报名截止前 3 天在公告条置顶提醒。
+        </div>
+      </aside>
+
+      <!-- 中：主内容 -->
+      <div class="main-col">
+
+        <!-- 1. 主题领域概览 -->
+        <section class="section" id="overview" aria-labelledby="overview-h">
+          <div class="section-head">
+            <h2 id="overview-h">男模世界 行业概览</h2>
+            <span class="section-sub">赛事 / 档案 / 秀场 / 经纪</span>
+          </div>
+          <div class="panel pad prose">
+            <p>男模行业的内容大体分为四条线。第一条是<strong>赛事与选拔</strong>，包括各地新人选拔赛、国际模特大赛分赛区、品牌专场试镜，节奏集中在每年春秋两季。第二条是<strong>模特档案</strong>，记录身高、三围、鞋码、发色瞳色、签约机构、代表作品，是判断一位模特是否适配某类拍摄的基础资料。第三条是<strong>秀场与型录</strong>，男装周的走秀名单、设计师品牌 lookbook、电商与杂志的拍摄型录，能看出风格取向与造型团队。第四条是<strong>经纪与合同</strong>，涉及独家与非独家代理、抽成比例、海外派遣与买断条款。</p>
+            <p>当下值得关注的具体内容有三类：一是 2026 秋冬米兰与巴黎男装周的走秀阵容，新人占比明显上升；二是型录市场对“非标准身形”的需求扩大，偏瘦偏壮两类都有稳定岗位；三是亚洲区选拔赛的报名门槛从身高硬指标逐步转向综合镜头表现。男模世界按这四条线归档每一条具体记录，方便按人名、赛事名或品牌名检索。</p>
+          </div>
+        </section>
+
+        <!-- 2. 精选内容推荐 -->
+        <section class="section" id="featured" aria-labelledby="featured-h">
+          <div class="section-head">
+            <h2 id="featured-h">精选男模档案与型录</h2>
+            <span class="section-sub">6 条 · 按热度排序</span>
+          </div>
+          <div class="card-grid">
+
+            <article class="card">
+              <div class="card-media">
+                <img src="https://picsum.photos/seed/nanmo-dangan01/400/300" width="400" height="300" loading="lazy" alt="陈亦然米兰男装周走秀档案封面">
+                <span class="card-tag">模特档案</span>
+              </div>
+              <div class="card-body">
+                <h3><a href="#featured">陈亦然 · 米兰男装周三场连走</a></h3>
+                <p class="card-desc">188cm，上海签约，2026 秋冬为两个意大利品牌连走三场，台步以肩线稳定著称，本季新增两组外套型录。</p>
+                <div class="card-tags"><span class="tag">米兰男装周</span><span class="tag">台步</span><span class="tag">外套型录</span></div>
+                <div class="card-meta"><span class="hot">热度 9.4</span><span>更新于 12-01</span></div>
+              </div>
+            </article>
+
+            <article class="card">
+              <div class="card-media">
+                <img src="https://picsum.photos/seed/nanmo-saishi02/400/300" width="400" height="300" loading="lazy" alt="亚洲新人男模选拔赛现场记录">
+                <span class="card-tag">赛事选拔</span>
+              </div>
+              <div class="card-body">
+                <h3><a href="#featured">亚洲新人男模选拔赛 · 华东赛区</a></h3>
+                <p class="card-desc">12 月 14 日初选，考核项为镜头测试、静态造型与 30 秒自我介绍，往届前三名中有两人已进入国际经纪名单。</p>
+                <div class="card-tags"><span class="tag">新人选拔</span><span class="tag">镜头测试</span><span class="tag">华东赛区</span></div>
+                <div class="card-meta"><span class="hot">热度 9.1</span><span>报名 12-12 截止</span></div>
+              </div>
+            </article>
+
+            <article class="card">
+              <div class="card-media">
+                <img src="https://picsum.photos/seed/nanmo-xinglu03/400/300" width="400" height="300" loading="lazy" alt="秋冬男装大衣型录拍摄现场">
+                <span class="card-tag">杂志型录</span>
+              </div>
+              <div class="card-body">
+                <h3><a href="#featured">秋冬大衣型录 · 六人组拍摄</a></h3>
+                <p class="card-desc">摄影棚内完成，造型聚焦羊毛大衣与高领针织，参与模特平均身高 186cm，成片用于品牌线上主视觉。</p>
+                <div class="card-tags"><span class="tag">大衣</span><span class="tag">高领针织</span><span class="tag">主视觉</span></div>
+                <div class="card-meta"><span class="hot">热度 8.7</span><span>更新于 11-29</span></div>
+              </div>
+            </article>
+
+            <article class="card">
+              <div class="card-media">
+                <img src="https://picsum.photos/seed/nanmo-jingji04/400/300" width="400" height="300" loading="lazy" alt="男模经纪机构签约与海外派遣说明图">
+                <span class="card-tag">经纪机构</span>
+              </div>
+              <div class="card-body">
+                <h3><a href="#featured">海外派遣合同 · 抽成与买断条款</a></h3>
+                <p class="card-desc">梳理欧洲与日韩两条派遣线的常见条款，包含 3 个月短约、住宿扣除方式与独家条款的解除条件。</p>
+                <div class="card-tags"><span class="tag">海外派遣</span><span class="tag">独家代理</span><span class="tag">抽成比例</span></div>
+                <div class="card-meta"><span class="hot">热度 8.5</span><span>更新于 11-26</span></div>
+              </div>
+            </article>
+
+            <article class="card">
+              <div class="card-media">
+                <img src="https://picsum.photos/seed/nanmo-xiuchang05/400/300" width="400" height="300" loading="lazy" alt="巴黎男装周街头风格走秀记录">
+                <span class="card-tag">男装秀场</span>
+              </div>
+              <div class="card-body">
+                <h3><a href="#featured">巴黎男装周 · 街头风格专场</a></h3>
+                <p class="card-desc">本场以宽松廓形与工装元素为主，走秀模特中四位来自亚洲经纪公司，造型含机能外套与厚底靴。</p>
+                <div class="card-tags"><span class="tag">巴黎男装周</span><span class="tag">街头风格</span><span class="tag">工装</span></div>
+                <div class="card-meta"><span class="hot">热度 8.3</span><span>更新于 11-24</span></div>
+              </div>
+            </article>
+
+            <article class="card">
+              <div class="card-media">
+                <img src="https://picsum.photos/seed/nanmo-xinti06/400/300" width="400" height="300" loading="lazy" alt="男模形体训练与镜头表现课程记录">
+                <span class="card-tag">新人入门</span>
+              </div>
+              <div class="card-body">
+                <h3><a href="#featured">镜头测试训练 · 六周形体计划</a></h3>
+                <p class="card-desc">从体态矫正、表情控制到试镜自我介绍，六周课程覆盖新人最常见的三个短板，附每周训练清单。</p>
+                <div class="card-tags"><span class="tag">镜头测试</span><span class="tag">形体训练</span><span class="tag">表情控制</span></div>
+                <div class="card-meta"><span class="hot">热度 8.0</span><span>更新于 11-21</span></div>
+              </div>
+            </article>
+
+          </div>
+        </section>
+
+        <!-- 3. 最新更新 -->
+        <section class="section" id="updates" aria-labelledby="updates-h">
+          <div class="section-head">
+            <h2 id="updates-h">最新更新与赛事动态</h2>
+            <span class="section-sub">12 条 · 近 7 天</span>
+          </div>
+          <div class="panel pad">
+            <ul class="updates">
+              <li class="update-item"><span class="update-time">12-03</span><div><h4>米兰秋冬男装周 12 场型录归档</h4><p>含走秀顺序表与造型团队名单，可按品牌检索。</p></div></li>
+              <li class="update-item"><span class="update-time">12-03</span><div><h4>陈亦然新增两组外套型录</h4><p>拍摄于上海棚内，造型为长款羊毛大衣。</p></div></li>
+              <li class="update-item"><span class="update-time">12-02</span><div><h4>亚洲新人选拔赛华东赛区报名破千</h4><p>初选名单将于 12 月 10 日公布。</p></div></li>
+              <li class="update-item"><span class="update-time">12-02</span><div><h4>某欧洲经纪开放亚洲区试镜通道</h4><p>接受 180cm 以上、有走秀经验者投递。</p></div></li>
+              <li class="update-item"><span class="update-time">12-01</span><div><h4>男装周街拍专题更新 24 张</h4><p>补充了机能外套与厚底靴的搭配细节。</p></div></li>
+              <li class="update-item"><span class="update-time">12-01</span><div><h4>海外派遣合同说明页修订</h4><p>新增日韩线住宿扣除的两种计算方式。</p></div></li>
+              <li class="update-item"><span class="update-time">11-30</span><div><h4>秋冬大衣型录成片上线</h4><p>六人组拍摄，主视觉已用于品牌线上首页。</p></div></li>
+              <li class="update-item"><span class="update-time">11-29</span><div><h4>镜头测试训练营第六期开课</h4><p>本期增加 30 秒自我介绍录像复盘环节。</p></div></li>
+              <li class="update-item"><span class="update-time">11-28</span><div><h4>巴黎男装周街头专场新增四位亚洲模特</h4><p>其中两位为首次登上国际秀场。</p></div></li>
+              <li class="update-item"><span class="update-time">11-27</span><div><h4>非标准身形岗位需求上升</h4><p>电商型录对偏壮体型的选角比例提高。</p></div></li>
+              <li class="update-item"><span class="update-time">11-26</span><div><h4>经纪机构频道新增 5 家档案</h4><p>覆盖上海、广州与首尔三地。</p></div></li>
+              <li class="update-item"><span class="update-time">11-25</span><div><h4>男模身高与鞋码对照表更新</h4><p>补充了欧码与日码的换算行。</p></div></li>
+            </ul>
+          </div>
+        </section>
+
+        <!-- 4. 分类入口 -->
+        <section class="section" id="categories" aria-labelledby="categories-h">
+          <div class="section-head">
+            <h2 id="categories-h">分类入口</h2>
+            <span class="section-sub">8 个垂类</span>
+          </div>
+          <div class="cat-grid">
+            <a class="cat-item" href="#featured"><strong>赛事选拔</strong><span>新人赛、分赛区初选、品牌专场试镜</span><em>24 条记录</em></a>
+            <a class="cat-item" href="#featured"><strong>男装秀场</strong><span>米兰、巴黎、东京男装周走秀名单</span><em>312 条记录</em></a>
+            <a class="cat-item" href="#featured"><strong>杂志型录</strong><span>电商主视觉、杂志大片、品牌 lookbook</span><em>106 条记录</em></a>
+            <a class="cat-item" href="#featured"><strong>经纪机构</strong><span>签约条件、抽成比例、海外派遣</span><em>58 家机构</em></a>
+            <a class="cat-item" href="#guide"><strong>新人入门</strong><span>镜头测试、形体训练、自我介绍</span><em>19 篇指南</em></a>
+            <a class="cat-item" href="#deep"><strong>行业规则</strong><span>独家代理、买断条款、试镜流程</span><em>31 条说明</em></a>
+            <a class="cat-item" href="#news"><strong>造型与形体</strong><span>体态矫正、发型管理、赛前准备</span><em>22 篇内容</em></a>
+            <a class="cat-item" href="#rank"><strong>榜单排行</strong><span>新人热度、秀场出场数、型录曝光</span><em>9 份榜单</em></a>
+          </div>
+        </section>
+
+        <!-- 5. 深度解析 -->
+        <section class="section deep" id="deep" aria-labelledby="deep-h">
+          <div class="section-head">
+            <h2 id="deep-h">深度解析：男模的赛道差异与评判维度</h2>
+            <span class="section-sub">走秀 / 型录 / 商业</span>
+          </div>
+          <div class="panel pad">
+            <div class="deep-split">
+              <div>
+                <h3>三条赛道的工作方式不同</h3>
+                <p>男模的工作大致分为走秀、型录与商业活动三类，三者的选角标准并不通用。走秀看的是身形比例、台步稳定性与临场节奏，一场秀通常只给每位模特 30 到 60 秒；型录看的是镜头表现与可塑性，一组拍摄可能持续 6 到 10 小时，需要反复调整表情与姿态；商业活动则更看整体气质与配合度，例如品牌站台、发布会与线下活动。</p>
+                <h3>评判一位男模通常看四个维度</h3>
+                <ul>
+                  <li><strong>身形比例</strong>：身高、肩宽、上下身比例，走秀对肩线与腿长要求更严格。</li>
+                  <li><strong>镜头表现</strong>：能否在静态中给出稳定且有变化的表情，型录选角最看重这一项。</li>
+                  <li><strong>台步与节奏</strong>：步幅、重心与转身处理，直接影响走秀导演的判断。</li>
+                  <li><strong>职业配合度</strong>：试镜准时、造型配合、拍摄耐力，长期合作更依赖这一项。</li>
+                </ul>
+                <h3>不同类型赛事的门槛差别</h3>
+                <p>新人选拔赛通常不设签约门槛，重在镜头测试与基础台步；国际模特大赛分赛区会要求走秀经验与机构推荐；品牌专场试镜则直接对接具体拍摄需求，往往在报名后一周内完成筛选。理解这三类差别，能避免在不适配的赛事上反复投入。</p>
+              </div>
+              <div class="quote-card">
+                <p>“走秀是短跑，型录是马拉松。很多新人台步很稳，但在棚里待六小时就撑不住表情，这是两条完全不同的能力线。”</p>
+                <div class="who"><b>林致远</b>男装秀场导演 · 12 年选角经验</div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- 6. 体验指南 -->
+        <section class="section" id="guide" aria-labelledby="guide-h">
+          <div class="section-head">
+            <h2 id="guide-h">接触男模内容的顺序与判断依据</h2>
+            <span class="section-sub">从看什么到怎么比较</span>
+          </div>
+          <div class="steps">
+            <div class="step">
+              <h4>先看走秀名单，建立风格印象</h4>
+              <p>从米兰或巴黎男装周的走秀顺序表入手，能快速看出某位模特适合的廓形与品牌调性，比单看照片更准确。</p>
+            </div>
+            <div class="step">
+              <h4>再读模特档案，核对硬性条件</h4>
+              <p>身高、肩宽、鞋码与签约机构是判断适配度的基础，档案里若有代表作品，优先看与目标类型接近的那几组。</p>
+            </div>
+            <div class="step">
+              <h4>判断一组型录值不值得细看</h4>
+              <p>看造型团队与摄影署名，再看成片用途是主视觉还是内页。主视觉通常代表品牌当季的取向，参考价值更高。</p>
+            </div>
+            <div class="step">
+              <h4>同类条目比较时抓住差异点</h4>
+              <p>两位模特条件接近时，比较台步视频与镜头测试片段，比对比分和热度更能反映实际水平。</p>
+            </div>
+            <div class="step">
+              <h4>新人从赛事记录开始积累判断</h4>
+              <p>先看往届前三名的后续发展，再决定是否投入报名。赛事记录里的评审构成往往比宣传语更有信息量。</p>
+            </div>
+          </div>
+        </section>
+
+        <!-- 7. FAQ -->
+        <section class="section" id="faq" aria-labelledby="faq-h">
+          <div class="section-head">
+            <h2 id="faq-h">常见问答</h2>
+            <span class="section-sub">6 个高频问题</span>
+          </div>
+          <div class="faq">
+            <details>
+              <summary>男模赛事一般多久举办一次？</summary>
+              <div class="ans">新人选拔赛多集中在春秋两季，华东与华南赛区通常每年各办一届；国际模特大赛分赛区按年度排期；品牌专场试镜没有固定周期，随拍摄需求随时开放。</div>
+            </details>
+            <details>
+              <summary>走秀模特和型录模特有什么区别？</summary>
+              <div class="ans">走秀模特侧重身形比例、台步节奏与临场应变，单场工作时长短但强度集中；型录模特更看镜头表现与表情控制，单次拍摄往往持续数小时，需要稳定的耐力与可塑性。</div>
+            </details>
+            <details>
+              <summary>第一次接触男模行业，从哪类内容开始看比较好？</summary>
+              <div class="ans">建议先看往届新人选拔赛的记录，了解报名条件与考核项，再读几份完整的模特档案，对照身高、肩宽与代表作品，建立对行业门槛的基本判断。</div>
+            </details>
+            <details>
+              <summary>男模的身高要求通常是多少？</summary>
+              <div class="ans">走秀方向常见门槛在 185cm 以上，型录与商业方向相对宽松，部分电商型录接受 178cm 以上。不同品牌与地区差异明显，具体以赛事或试镜公告为准。</div>
+            </details>
+            <details>
+              <summary>独家代理和非独家代理怎么选？</summary>
+              <div class="ans">独家代理资源集中、推单效率高，但限制其他机构接单；非独家保留多条渠道，适合新人积累作品期。判断依据主要是机构近一年的实际派遣记录，而非合同年限。</div>
+            </details>
+            <details>
+              <summary>一组型录的评判标准通常看什么？</summary>
+              <div class="ans">先看造型与品牌当季取向是否一致，再看模特的表情变化是否自然，最后看摄影与灯光是否服务于服装本身。主视觉用途的型录参考价值通常高于内页。</div>
+            </details>
+          </div>
+        </section>
+
+        <!-- 8. 用户评论 -->
+        <section class="section" id="comments" aria-labelledby="comments-h">
+          <div class="section-head">
+            <h2 id="comments-h">社区评论</h2>
+            <span class="section-sub">16 条 · 来自档案与赛事页</span>
+          </div>
+          <div class="comments">
+            <div class="comment"><div class="comment-top"><span class="avatar">陈</span><b>陈默不默</b><span>12-03</span></div><p>陈亦然那三场走秀的台步确实稳，尤其是第二场那个转身，肩线几乎没晃。</p></div>
+            <div class="comment"><div class="comment-top"><span class="avatar">苏</span><b>苏北老李</b><span>12-03</span></div><p>华东赛区报名破千了，<em>镜头测试</em>这一项淘汰率应该很高，建议提前录像复盘。</p></div>
+            <div class="comment"><div class="comment-top"><span class="avatar">林</span><b>林间有风</b><span>12-02</span></div><p>秋冬大衣型录六人组里，第三位模特的表情控制最好，其他几位稍显紧绷。</p></div>
+            <div class="comment"><div class="comment-top"><span class="avatar">周</span><b>周予安</b><span>12-02</span></div><p>海外派遣合同的住宿扣除那一段讲得清楚，之前一直没搞明白日韩线怎么算。</p></div>
+            <div class="comment"><div class="comment-top"><span class="avatar">何</span><b>何遇川</b><span>12-01</span></div><p>巴黎街头专场那四套机能外套不错，但厚底靴搭配有点重复，造型上可以再变化。</p></div>
+            <div class="comment"><div class="comment-top"><span class="avatar">许</span><b>许一程</b><span>12-01</span></div><p>新人六周形体计划里体态矫正那块挺实用，自己练了两周圆肩有改善。</p></div>
+            <div class="comment"><div class="comment-top"><span class="avatar">吴</span><b>吴乘舟</b><span>11-30</span></div><p>身高 178 的也能做型录，这点对大部分人更友好，不必死磕走秀。</p></div>
+            <div class="comment"><div class="comment-top"><span class="avatar">郑</span><b>郑云起</b><span>11-30</span></div><p>非标准身形岗位需求上升这条是真的，最近电商型录里偏壮体型明显多了。</p></div>
+            <div class="comment"><div class="comment-top"><span class="avatar">沈</span><b>沈砚之</b><span>11-29</span></div><p>深度解析里讲的四条评判维度比较中肯，尤其是配合度那一条，长期合作确实看这个。</p></div>
+            <div class="comment"><div class="comment-top"><span class="avatar">方</span><b>方既白</b><span>11-29</span></div><p>想问下独家代理这块，签三年是不是太长了？有没有短约的机构推荐。</p></div>
+            <div class="comment"><div class="comment-top"><span class="avatar">韩</span><b>韩听澜</b><span>11-28</span></div><p>亚洲模特上巴黎秀场越来越多，但走秀顺序大多靠后，压轴还是欧美面孔居多。</p></div>
+            <div class="comment"><div class="comment-top"><span class="avatar">唐</span><b>唐未晚</b><span>11-28</span></div><p>型录判断标准那段写得实在，主视觉和内页的参考价值确实不一样。</p></div>
+            <div class="comment"><div class="comment-top"><span class="avatar">罗</span><b>罗青野</b><span>11-27</span></div><p>赛事记录里要是能加上评审构成就更好了，现在只有考核项。</p></div>
+            <div class="comment"><div class="comment-top"><span class="avatar">叶</span><b>叶知秋</b><span>11-27</span></div><p>镜头测试训练营第六期加了录像复盘，这个环节比单纯讲理论有用得多。</p></div>
+            <div class="comment"><div class="comment-top"><span class="avatar">程</span><b>程十安</b><span>11-26</span></div><p>鞋码对照表更新了欧码和日码，之前一直换算错，这次终于对上了。</p></div>
+            <div class="comment"><div class="comment-top"><span class="avatar">梁</span><b>梁子墨</b><span>11-26</span></div><p>米兰那 12 场型录归档的速度很快，走秀顺序表能直接对照品牌看。</p></div>
+          </div>
+        </section>
+
+        <!-- 9. 相关资讯 -->
+        <section class="section" id="news" aria-labelledby="news-h">
+          <div class="section-head">
+            <h2 id="news-h">相关资讯</h2>
+            <span class="section-sub">6 条 · 近期动态</span>
+          </div>
+          <div class="panel pad">
+            <div class="news-list">
+              <article class="news-item">
+                <div class="news-thumb"><img src="https://picsum.photos/seed/nanmo-zixun01/600/400" width="600" height="400" loading="lazy" alt="米兰秋冬男装周走秀名单公布现场"></div>
+                <div>
+                  <h4><a href="#news">米兰秋冬男装周走秀名单公布，新人占比升至三成</a></h4>
+                  <div class="news-meta"><time datetime="2026-12-02">2026-12-02</time> · 赛事</div>
+                  <p>本季共有 12 个品牌公布走秀阵容，首次登场的模特比例明显提升，其中亚洲面孔增加 5 位。</p>
+                </div>
+              </article>
+              <article class="news-item">
+                <div class="news-thumb"><img src="https://picsum.photos/seed/nanmo-zixun02/600/400" width="600" height="400" loading="lazy" alt="亚洲新人男模选拔赛报名现场"></div>
+                <div>
+                  <h4><a href="#news">亚洲新人选拔赛华东赛区报名破千，初选名单 12 月 10 日公布</a></h4>
+                  <div class="news-meta"><time datetime="2026-12-01">2026-12-01</time> · 选拔</div>
+                  <p>考核项维持镜头测试、静态造型与自我介绍三项，主办方提示报名者提前准备 30 秒录像。</p>
+                </div>
+              </article>
+              <article class="news-item">
+                <div class="news-thumb"><img src="https://picsum.photos/seed/nanmo-zixun03/600/400" width="600" height="400" loading="lazy" alt="男模经纪机构海外派遣合同修订说明"></div>
+                <div>
+                  <h4><a href="#news">多家经纪机构调整海外派遣条款，短约比例上升</a></h4>
+                  <div class="news-meta"><time datetime="2026-11-30">2026-11-30</time> · 经纪</div>
+                  <p>3 个月短约成为主流，住宿扣除方式从固定金额改为按城市分级，买断条款的适用范围收窄。</p>
+                </div>
+              </article>
+              <article class="news-item">
+                <div class="news-thumb"><img src="https://picsum.photos/seed/nanmo-zixun04/600/400" width="600" height="400" loading="lazy" alt="电商型录非标准身形选角趋势"></div>
+                <div>
+                  <h4><a href="#news">电商型录选角趋向多元，偏壮体型岗位需求上升</a></h4>
+                  <div class="news-meta"><time datetime="2026-11-28">2026-11-28</time> · 市场</div>
+                  <p>秋冬档期内，偏壮体型的选角比例较上季提高约两成，主要集中在户外与针织品类。</p>
+                </div>
+              </article>
+              <article class="news-item">
+                <div class="news-thumb"><img src="https://picsum.photos/seed/nanmo-zixun05/600/400" width="600" height="400" loading="lazy" alt="巴黎男装周街头风格专场走秀"></div>
+                <div>
+                  <h4><a href="#news">巴黎男装周街头专场落幕，机能外套成造型焦点</a></h4>
+                  <div class="news-meta"><time datetime="2026-11-26">2026-11-26</time> · 秀场</div>
+                  <p>本场以宽松廓形与工装元素为主，四位亚洲模特参与走秀，其中两位为首次登上国际秀场。</p>
+                </div>
+              </article>
+              <article class="news-item">
+                <div class="news-thumb"><img src="https://picsum.photos/seed/nanmo-zixun06/600/400" width="600" height="400" loading="lazy" alt="男模镜头测试训练营开课现场"></div>
+                <div>
+                  <h4><a href="#news">镜头测试训练营第六期开课，新增录像复盘环节</a></h4>
+                  <div class="news-meta"><time datetime="2026-11-24">2026-11-24</time> · 培训</div>
+                  <p>课程覆盖体态矫正、表情控制与试镜自我介绍，本期增加 30 秒录像逐帧复盘。</p>
+                </div>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <!-- 10. 相关推荐 -->
+        <section class="section" id="related" aria-labelledby="related-h">
+          <div class="section-head">
+            <h2 id="related-h">相关推荐方向</h2>
+            <span class="section-sub">延伸阅读</span>
+          </div>
+          <div class="panel pad">
+            <div class="reco">
+              <a href="#featured">米兰男装周走秀顺序表<small>312</small></a>
+              <a href="#featured">新人选拔镜头测试清单<small>19</small></a>
+              <a href="#deep">独家代理与短约对比<small>31</small></a>
+              <a href="#featured">秋冬大衣型录造型解析<small>106</small></a>
+              <a href="#guide">台步训练与重心控制<small>指南</small></a>
+              <a href="#news">非标准身形选角趋势<small>市场</small></a>
+              <a href="#rank">新人热度周榜<small>9</small></a>
+              <a href="#faq">身高与鞋码对照表<small>工具</small></a>
+            </div>
+          </div>
+        </section>
+
+        <!-- 11. 补充板块：榜单 -->
+        <section class="section" id="rank" aria-labelledby="rank-h">
+          <div class="section-head">
+            <h2 id="rank-h">本周新人热度榜</h2>
+            <span class="section-sub">按档案浏览与试镜记录</span>
+          </div>
+          <div class="panel pad">
+            <div class="rank-list">
+              <div class="rank-item"><span class="rank-no">1</span><b>陈亦然 · 米兰三场连走</b><span>热度 9.4</span></div>
+              <div class="rank-item"><span class="rank-no">2</span><b>顾行舟 · 秋冬型录六人组</b><span>热度 8.9</span></div>
+              <div class="rank-item"><span class="rank-no">3</span><b>沈砚清 · 华东赛区初选第一</b><span>热度 8.6</span></div>
+              <div class="rank-item"><span class="rank-no">4</span><b>周予安 · 巴黎街头专场首秀</b><span>热度 8.2</span></div>
+              <div class="rank-item"><span class="rank-no">5</span><b>叶知秋 · 镜头测试训练营助教</b><span>热度 7.8</span></div>
+              <div class="rank-item"><span class="rank-no">6</span><b>梁子墨 · 电商针织型录</b><span>热度 7.5</span></div>
+            </div>
+          </div>
+        </section>
+
+      </div>
+
+      <!-- 右：辅助栏 -->
+      <aside class="aside-col" aria-label="辅助信息">
+
+        <div class="aside-block panel pad">
+          <p class="aside-title">站内查找</p>
+          <div class="aside-search">
+            <label for="asideSearch" style="position:absolute;left:-9999px">查找档案或赛事</label>
+            <input id="asideSearch" type="search" placeholder="输入模特名 / 赛事名" autocomplete="off">
+            <div class="aside-search-result" id="asideSearchResult" aria-live="polite">试试“陈亦然”“米兰”“选拔赛”。</div>
+          </div>
+        </div>
+
+        <div class="aside-block panel pad">
+          <p class="aside-title">近期赛事节点</p>
+          <ul class="aside-list">
+            <li><b>亚洲新人选拔赛初选</b><small>12 月 14 日 · 华东赛区</small></li>
+            <li><b>秋冬型录补拍</b><small>12 月 18 日 · 上海棚内</small></li>
+            <li><b>男装周春季名单公布</b><small>1 月 6 日 · 线上发布</small></li>
+            <li><b>镜头测试第七期开课</b><small>1 月 12 日 · 报名中</small></li>
+          </ul>
+        </div>
+
+        <div class="aside-block panel pad">
+          <p class="aside-title">热门档案</p>
+          <ul class="aside-list">
+            <li><b><a href="#featured">陈亦然</a></b><small>188cm · 上海签约</small></li>
+            <li><b><a href="#featured">顾行舟</a></b><small>186cm · 型录方向</small></li>
+            <li><b><a href="#featured">沈砚清</a></b><small>185cm · 新人赛初选</small></li>
+            <li><b><a href="#featured">周予安</a></b><small>187cm · 国际秀场</small></li>
+          </ul>
+        </div>
+
+        <div class="aside-block panel pad">
+          <p class="aside-title">相关频道</p>
+          <a class="aside-link" href="#categories">赛事选拔 · 24 条</a>
+          <a class="aside-link" href="#deep">行业规则 · 31 条</a>
+          <a class="aside-link" href="#guide">新人入门 · 19 篇</a>
+          <a class="aside-link" href="#news">造型与形体 · 22 篇</a>
+        </div>
+
+        <div class="aside-block aside-cta">
+          <h4>投稿你的男模档案</h4>
+          <p>填写身高、三围、鞋码与代表作品，审核通过后进入在册档案，可被赛事方检索。</p>
+          <a href="#top" id="joinCta">开始填写</a>
+        </div>
+
+      </aside>
+    </div>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-top">
+      <div>
+        <div class="footer-brand">
+          <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true">
+            <rect x="1" y="1" width="30" height="30" rx="8" fill="#b8894a"/>
+            <path d="M9 23V11.6l7 6.2 7-6.2V23" fill="none" stroke="#1b1f2a" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+            <circle cx="16" cy="8.4" r="1.7" fill="#1b1f2a"/>
+          </svg>
+          <span>
+            <span class="brand-text">男模世界</span>
+            <span class="brand-sub">MALE MODEL WORLD</span>
+          </span>
+        </div>
+        <p class="footer-about">聚焦男模行业的赛事赛程、模特档案、秀场型录与经纪签约，按可检索的具体条目归档，服务关注男模行业与男装时尚的读者。</p>
+      </div>
+      <div class="footer-col">
+        <h5>内容频道</h5>
+        <a href="#featured">精选档案</a>
+        <a href="#updates">最新动态</a>
+        <a href="#categories">分类入口</a>
+        <a href="#deep">深度解析</a>
+      </div>
+      <div class="footer-col">
+        <h5>实用内容</h5>
+        <a href="#guide">体验指南</a>
+        <a href="#faq">常见问答</a>
+        <a href="#rank">榜单排行</a>
+        <a href="#related">相关推荐</a>
+      </div>
+      <div class="footer-col">
+        <h5>社区</h5>
+        <a href="#comments">用户评论</a>
+        <a href="#news">相关资讯</a>
+        <a href="#top">投稿档案</a>
+        <a href="#overview">行业概览</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 男模世界 · 内容归档与社区讨论</span>
+      <span>档案数据含示例条目，赛事与签约信息以主办方及机构公告为准</span>
+      <span>身高、三围等条件以官方公布为准</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航 */
+  var nav = document.getElementById('navMain');
+  var toggle = document.getElementById('menuToggle');
+  if(toggle && nav){
+    toggle.addEventListener('click', function(){
+      var open = nav.classList.toggle('open');
+      toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+      toggle.setAttribute('aria-label', open ? '收起导航' : '展开导航');
+    });
+    nav.addEventListener('click', function(e){
+      if(e.target.tagName === 'A' && window.innerWidth <= 740){
+        nav.classList.remove('open');
+        toggle.setAttribute('aria-expanded','false');
+      }
+    });
+  }
+
+  /* 本地可见内容查找 */
+  function collectIndex(){
+    var nodes = document.querySelectorAll('main h3, main h4, main .card-desc, main .update-item p, main .cat-item strong, main .cat-item span, main .reco a, main .faq summary, main .news-item h4, main .news-item p, main .aside-list b, main .rank-item b');
+    var arr = [];
+    nodes.forEach(function(n){
+      var t = (n.textContent || '').replace(/\s+/g,' ').trim();
+      if(t) arr.push({text:t, el:n});
+    });
+    return arr;
+  }
+  var INDEX = collectIndex();
+
+  function clearMarks(){
+    document.querySelectorAll('.search-hit').forEach(function(el){
+      el.classList.remove('search-hit');
+      el.style.outline = '';
+      el.style.outlineOffset = '';
+      el.style.background = '';
+    });
+  }
+
+  function runSearch(q, resultEl){
+    q = (q || '').trim();
+    clearMarks();
+    if(!q){
+      if(resultEl) resultEl.textContent = '试试“陈亦然”“米兰”“选拔赛”。';
+      return;
+    }
+    var hits = INDEX.filter(function(item){
+      return item.text.toLowerCase().indexOf(q.toLowerCase()) !== -1;
+    });
+    if(!hits.length){
+      if(resultEl) resultEl.innerHTML = '<span style="color:#8c6234">未找到与“'+escapeHtml(q)+'”相关的内容，可尝试“档案”“竞选”“型录”。</span>';
+      return;
+    }
+    var first = hits[0].el;
+    first.style.outline = '2px solid #b8894a';
+    first.style.outlineOffset = '3px';
+    first.style.background = '#fffdf6';
+    if(resultEl){
+      var names = hits.slice(0,3).map(function(h){return h.text.slice(0,16);}).join('、');
+      resultEl.innerHTML = '找到 <b>'+hits.length+'</b> 条：'+escapeHtml(names)+(hits.length>3?' 等':'');
+    }
+    first.scrollIntoView({behavior:'smooth', block:'center'});
+  }
+
+  function escapeHtml(s){
+    return String(s).replace(/[&<>"']/g, function(c){
+      return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];
+    });
+  }
+
+  var siteSearch = document.getElementById('siteSearch');
+  var searchBtn = document.getElementById('searchBtn');
+  var asideSearch = document.getElementById('asideSearch');
+  var asideResult = document.getElementById('asideSearchResult');
+
+  if(searchBtn && siteSearch){
+    searchBtn.addEventListener('click', function(){ runSearch(siteSearch.value, null); });
+    siteSearch.addEventListener('keydown', function(e){
+      if(e.key === 'Enter'){ e.preventDefault(); runSearch(siteSearch.value, null); }
+    });
+  }
+  if(asideSearch){
+    var timer = null;
+    asideSearch.addEventListener('input', function(){
+      clearTimeout(timer);
+      var v = asideSearch.value;
+      timer = setTimeout(function(){ runSearch(v, asideResult); }, 260);
+    });
+    asideSearch.addEventListener('keydown', function(e){
+      if(e.key === 'Enter'){ e.preventDefault(); runSearch(asideSearch.value, asideResult); }
+    });
+  }
+
+  /* 投稿入口轻交互提示 */
+  var joinBtn = document.getElementById('joinBtn');
+  var joinCta = document.getElementById('joinCta');
+  function joinHint(e){
+    e.preventDefault();
+    var tip = document.getElementById('joinTip');
+    if(!tip){
+      tip = document.createElement('div');
+      tip.id = 'joinTip';
+      tip.setAttribute('role','status');
+      tip.style.cssText = 'position:fixed;left:50%;bottom:28px;transform:translateX(-50%);background:#1b1f2a;color:#f2efe9;font-size:13px;padding:10px 18px;border-radius:20px;z-index:99;box-shadow:0 8px 24px rgba(0,0,0,.25);max-width:88vw;text-align:center;';
+      document.body.appendChild(tip);
+    }
+    tip.textContent = '投稿入口筹备中：请先通过社区评论留下档案要点，编辑会联系你核对。';
+    tip.style.display = 'block';
+    clearTimeout(tip._t);
+    tip._t = setTimeout(function(){ tip.style.display = 'none'; }, 3600);
+  }
+  if(joinBtn) joinBtn.addEventListener('click', joinHint);
+  if(joinCta) joinCta.addEventListener('click', joinHint);
+})();
+</script>
+</body>
+                  </html>
